@@ -1,17 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://rasostudios.com/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://rasostudios.com/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://rasostudios.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rasostudios.com/"/>
+    <image:image><image:loc>https://rasostudios.com/img/portrait-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://rasostudios.com/img/og.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://rasostudios.com/it/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://rasostudios.com/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://rasostudios.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rasostudios.com/"/>
+    <image:image><image:loc>https://rasostudios.com/img/portrait-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://rasostudios.com/img/og.jpg</image:loc></image:image>
   </url>
 </urlset>
